@@ -16,7 +16,7 @@ spec:
       - name: mi-app-container
         image: mi-app:latest
         imagePullPolicy: IfNotPresent
-        ports:
+        ports: 
         - containerPort: 5000
 ---
 apiVersion: v1
